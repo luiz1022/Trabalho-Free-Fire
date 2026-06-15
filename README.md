@@ -1,1 +1,2 @@
 # Trabalho-Free-Fire
+Sistema de gerenciamento de inventário inspirado no jogo Free Fire, desenvolvido em linguagem C. O projeto implementa uma lista sequencial estática para controle de itens da mochila do jogador, permitindo cadastrar, listar, buscar e remover itens. Durante o desenvolvimento foram aplicados conceitos de estruturas de dados, manipulação de strings, busca sequencial, vetores de structs, modularização com funções e validação de entradas do usuário.
